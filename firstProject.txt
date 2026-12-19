@@ -1,0 +1,27 @@
+$BASS:
+note("D3 F#2 C# A3".sub(12))
+.sound("supersaw")
+.slow(4)
+
+$arp:
+n("0 5 7 8").chord("<D^7 F#-9 C#- A>")
+.sound("supersaw")
+.fast(2)
+
+$arp:
+n("0 5 7 8").chord("<D^7 F#-9 C#- A>").voicing()
+
+$chord:
+chord("<D^7 F#-9 C#- A>").voicing()
+.slow(2)
+
+$snare:
+sound("sd:6").beat("0,2,8",16)
+
+$hat:
+sound("hh:2").beat("0,2,4,6,7",16)
+.gain(1.4)
+
+$kick:
+sound("bd:1").beat("0,6,7,15",16)
+.gain(2)
