@@ -8,7 +8,6 @@ n("<0 4 3 7>*16")
 .detune(.6)
 .scale("D:major:pentatonic")
 .lpf(slider (10000,1,10000))
-.o(3)
 
 $melmain:
 n("<<0 12 ~ 8> 6 1 7 4 <7 2> 6 2> *8")
@@ -32,7 +31,6 @@ note("<D2 F#2 B2 A2>".sub(12))
 .detune(.1)
 .crush(6)
 .diode("2.2")
-.o(3)
 
 $softbass:
 note("<D3 F#2 B2 A2>".sub(12))
@@ -40,17 +38,15 @@ note("<D3 F#2 B2 A2>".sub(12))
 .struct("x!4")
 .crush(7)
 .gain(1.4)
-.o(3)
 
 const n1 = "D^7@2 B-9 F#-7"
 const n2 = "G^9@2 B-11 C#10"
 $chords:
-chord(n1)
+chord(n2)
 .voicing()
 .sound("supersaw")
 .unison(12)
 .detune(.4)
-.o(3)
 .duckattack(.1)
 .slow(8)
 
