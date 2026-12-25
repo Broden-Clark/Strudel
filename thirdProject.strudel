@@ -1,5 +1,15 @@
-$: s("bossdr110_bd*4")
-$: s("bossdr110_sd*2")
-closedhat:s("bossdr110_hh*16").decay(0.05)
-openhat: s("bossdr110_oh*4")
-pad: s("pad").clip(1).postgain(0.7).note("C2").transpose(-8)
+//$kick: 
+  s("bossdr110_bd*4")
+//$snare: 
+  s("bossdr110_sd*2")
+//$closedhat:
+  s("bossdr110_hh*16")
+  .decay(0.05)
+//$openhat:
+  s("bossdr110_oh*4")
+$pad:
+  s("gm_pad_poly")
+  .clip(1)
+  .postgain(0.7)
+  .note("C2")
+  .transpose(-8)
