@@ -1,0 +1,9 @@
+/* | Ctrl+S - Play | Ctrl+G - Stop | Ctrl+F - Sounds| Ctrl+H - Start/Stop Recording |  */
+setcpm(120/3)
+stack(
+    sound("BossDR110_bd BossDR110_hh - [BossDR110_hh]"),
+    chord("<C D E F>")
+        .voicing()
+        .sound("piano")
+        .gain(.7)
+)
